@@ -1,2 +1,2 @@
-# git-github_CursoEmVideo
+# git-github
 Versionamento de códigos 
