@@ -1,0 +1,24 @@
+giti init - inicializa o git, criando um arquivo oculto ".git"
+git status - visualiza alterações feitas
+git add "nome do arquivo" ou "." - adiciona um arquivo modificado
+git commit -m "o que foi alterado". - salva o arquivo modificado (versão)
+
+git log - mostra os commits e os códigos associados
+git diff - mostra alterações feitas
+git branch - mostra as brancas existentes 
+git checkout código - retorna para uma versão anterior 
+git checkout -b nomeNovaBranch - cria uma ramificação(branch)
+git checkout nomeBranch - acessa a branch especificada
+git merge nomeBranchQueSeraIncrementada - une a branch ramificada à master/main
+git switch - troca de branch
+git fetch 
+git remote add origin urlPastaGitHub - conexão para alocar a pasta local no repositório github
+git push - envia as modificações para o repositório 
+pull - traz informações do repositório remoto para a pasta local
+git clone urlPastaHub - cópia a pasta do guthub para computador local
+
+U (antes do commit)- repositorio local ainda nao está monitorando a alteração realizada
+M (após commit) - o git já está monitorando a alteração realizada
+
+
+compare & pull request - solicitacao para commit
